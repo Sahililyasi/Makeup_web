@@ -1,0 +1,71 @@
+{
+  "packages": [
+    {
+      "id": "pkg-bridal",
+      "name": "The Editorial Bride",
+      "tagline": "The signature luxury bridal experience",
+      "price": "$650",
+      "duration": "3 Hours",
+      "inclusions": [
+        "In-depth 90-minute preview & consultation",
+        "HD Airbrush & custom luxury skin prep",
+        "Premium mink or custom individual lashes",
+        "Full-size touch-up kit (lipstick, blot papers, sponge)",
+        "Collarbone & body glow application"
+      ],
+      "popular": true
+    },
+    {
+      "id": "pkg-glam",
+      "name": "Signature Red Carpet Glam",
+      "tagline": "For galas, special occasions, and milestones",
+      "price": "$250",
+      "duration": "75 Minutes",
+      "inclusions": [
+        "Premium skincare preparation & priming",
+        "Custom tailored eyes, contour, and highlight",
+        "Individual lashes or luxury strip lashes",
+        "Mini touch-up kit (sponge, lip color sample)",
+        "Long-wear lock setting spray"
+      ],
+      "popular": false
+    },
+    {
+      "id": "pkg-masterclass",
+      "name": "1-on-1 Makeup Masterclass",
+      "tagline": "Master your own face or learn professional techniques",
+      "price": "$400",
+      "duration": "2.5 Hours",
+      "inclusions": [
+        "Personalized vanity audit (what to keep/toss)",
+        "Step-by-step custom daytime to nighttime look",
+        "Expert brush & tool handling techniques",
+        "Curated list of shopping recommendations",
+        "Digital handbook & certificate of completion"
+      ],
+      "popular": false
+    }
+  ],
+  "addons": [
+    {
+      "name": "Additional Wedding Guest / Bridesmaid Glam",
+      "price": "$175 / person",
+      "description": "Premium look matching the bridal vibe, includes luxury strip lashes."
+    },
+    {
+      "name": "Early Morning Fee (Before 7:00 AM)",
+      "price": "$75",
+      "description": "Applies to start times prior to 7:00 AM for early setups."
+    },
+    {
+      "name": "Travel / Concierge Fee",
+      "price": "From $50",
+      "description": "Calculated based on mileage outside the primary metro area."
+    },
+    {
+      "name": "Bridal Second Look / Touch-up Transition",
+      "price": "$150 / hour",
+      "description": "On-site standby to transition from ceremony to reception look."
+    }
+  ]
+}

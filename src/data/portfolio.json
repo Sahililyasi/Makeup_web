@@ -1,0 +1,68 @@
+[
+  {
+    "id": "p1",
+    "title": "Aetherial Bridal Glam",
+    "category": "Bridal",
+    "image": "/images/bridal_after.png",
+    "description": "Soft, luminous skin-focused bridal look with warm rose-gold eyelids and plush nude lips.",
+    "client": "Clarissa M.",
+    "location": "Aman Resort, Utah",
+    "slider": {
+      "before": "/images/bridal_before.png",
+      "after": "/images/bridal_after.png"
+    }
+  },
+  {
+    "id": "p2",
+    "title": "Editorial Glass Skin",
+    "category": "Editorial",
+    "image": "/images/editorial_after.png",
+    "description": "High-shine editorial glaze with structured graphic eyeliner and stained cherry lips.",
+    "client": "Vogue Italia Runway",
+    "location": "New York, NY",
+    "slider": {
+      "before": "/images/editorial_before.png",
+      "after": "/images/editorial_after.png"
+    }
+  },
+  {
+    "id": "p3",
+    "title": "Signature Sunset Glam",
+    "category": "Glam",
+    "image": "/images/sunset_glam.png",
+    "description": "Bold, dramatic smoke paired with structured contours and a velvet copper lip.",
+    "client": "Met Gala Pre-party",
+    "location": "The Carlyle Hotel",
+    "slider": null
+  },
+  {
+    "id": "p4",
+    "title": "Luminescent Editorial",
+    "category": "Editorial",
+    "image": "/images/hero_bg.png",
+    "description": "Iridescent highlighting and watercolor eyes for a high-fashion spring layout.",
+    "client": "L'Officiel Magazine",
+    "location": "Paris, France",
+    "slider": null
+  },
+  {
+    "id": "p5",
+    "title": "Neo-Victorian Avant Garde",
+    "category": "SFX/Creative",
+    "image": "/images/sfx_creative.png",
+    "description": "Historical high-contrast features mixed with creative custom face-lace applications.",
+    "client": "Metropolitan Opera House",
+    "location": "Lincoln Center, NY",
+    "slider": null
+  },
+  {
+    "id": "p6",
+    "title": "Classic Hollywood Red Lip",
+    "category": "Glam",
+    "image": "/images/editorial_after.png",
+    "description": "Timeless matte porcelain base, sharp winged liner, and the perfect cool-toned crimson lip.",
+    "client": "Adriana K.",
+    "location": "Beverly Hills, CA",
+    "slider": null
+  }
+]

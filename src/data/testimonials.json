@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "quote": "Zara didn't just do my makeup; she created a feeling. I felt completely like myself, yet absolutely radiant and editorial. The makeup didn't budge even after hours of dancing.",
+    "author": "Clarissa Montgomery",
+    "role": "Editorial Bride"
+  },
+  {
+    "id": "t2",
+    "quote": "An absolute professional. Her understanding of how studio lighting affects skin texture is unmatched. She is our go-to artist for all major editorial covers.",
+    "author": "Marcus Lin",
+    "role": "Creative Director, Vogue"
+  },
+  {
+    "id": "t3",
+    "quote": "The hygiene protocols she practices are second to none. As someone with sensitive skin, her ultra-clean setup and sterile brush system made me feel completely safe and pampered.",
+    "author": "Dr. Aris Thorne",
+    "role": "Dermatologist & Client"
+  },
+  {
+    "id": "t4",
+    "quote": "Her 1-on-1 masterclass completely changed the way I look at my beauty routine. She taught me how to work with my features, not cover them up. Worth every penny!",
+    "author": "Genevieve Dubois",
+    "role": "Private Class Student"
+  }
+]
