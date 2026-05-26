@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { ArrowRight, Sparkles, ShieldCheck, GraduationCap } from 'lucide-react';
 import TestimonialTicker from '@/components/TestimonialTicker';
+import { BRAND_CONFIG } from '@/config/branding';
 
 export default function HomePage() {
   const containerVariants = {
@@ -71,7 +72,7 @@ export default function HomePage() {
             transition={{ duration: 1, delay: 0.4 }}
             className="text-sm md:text-base text-cream/70 font-sans tracking-wide max-w-lg leading-relaxed font-light"
           >
-            NYC-based celebrity and bridal makeup artist dedicated to creating flawless, high-definition skin transitions and red-carpet-worthy aesthetics.
+            Jamshedpur-based celebrity and bridal makeup artist dedicated to creating flawless, high-definition skin transitions and red-carpet-worthy aesthetics.
           </motion.p>
 
           <motion.div
@@ -104,7 +105,7 @@ export default function HomePage() {
           <div className="relative aspect-[3/4] overflow-hidden border border-charcoal/10 shadow-sm max-w-md mx-auto w-full">
             <Image
               src="/images/about_bio.png"
-              alt="Sarah Vance Portrait"
+              alt={`${BRAND_CONFIG.artistName} Portrait`}
               width={400}
               height={533}
               unoptimized
@@ -131,7 +132,7 @@ export default function HomePage() {
             </motion.h2>
 
             <motion.p variants={itemVariants} className="text-sm text-muted-grey leading-relaxed font-sans font-light">
-              Hi, I’m Sarah Vance. With over a decade of experience across New York, London, and Paris, I specialize in skin-centric makeup that translates beautifully in person and under studio lights. 
+              Hi, I’m {BRAND_CONFIG.artistName}. With over a decade of experience across Jamshedpur, London, and Paris, I specialize in skin-centric makeup that translates beautifully in person and under studio lights. 
             </motion.p>
 
             <motion.p variants={itemVariants} className="text-sm text-muted-grey leading-relaxed font-sans font-light">

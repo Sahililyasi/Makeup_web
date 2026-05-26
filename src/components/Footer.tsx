@@ -45,7 +45,7 @@ export default function Footer() {
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
               </svg>
             </a>
-            <a href="mailto:hello@auramakeup.com" className="text-cream/70 hover:text-rosegold transition-colors" aria-label="Email">
+            <a href={`mailto:${BRAND_CONFIG.email}`} className="text-cream/70 hover:text-rosegold transition-colors" aria-label="Email">
               <Mail className="w-5 h-5" />
             </a>
           </div>

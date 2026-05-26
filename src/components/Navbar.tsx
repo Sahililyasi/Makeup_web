@@ -160,7 +160,7 @@ export default function Navbar() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <div className="text-center text-[10px] tracking-wider text-muted-grey uppercase">
-                hello@auramakeup.com
+                {BRAND_CONFIG.email}
               </div>
             </motion.div>
           </motion.div>

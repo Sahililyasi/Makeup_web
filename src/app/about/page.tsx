@@ -4,6 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import { ShieldAlert, Award, Star, BookOpen, Check } from 'lucide-react';
 import Link from 'next/link';
+import { BRAND_CONFIG } from '@/config/branding';
 
 export default function AboutPage() {
   const achievements = [
@@ -28,7 +29,7 @@ export default function AboutPage() {
     'Brushes are thoroughly washed with sanitizing soap, conditioned, and misted with 99% Isopropyl Alcohol between every client.',
     'Products (creams, lipsticks, concealers) are scraped onto sterile stainless steel palettes with metal spatulas—never applied directly.',
     'Strict double-dipping ban. Single-use mascara wands, lip brushes, and cotton pads are immediately discarded.',
-    'A dedicated HEPA air purification system runs inside the Flatiron studio during all appointments.',
+    'A dedicated HEPA air purification system runs inside the Jamshedpur studio during all appointments.',
     'Sanitation of all vanity workspace countertops, chairs, and lighting structures occurs prior to client arrival.'
   ];
 
@@ -39,7 +40,7 @@ export default function AboutPage() {
         {/* Page Header */}
         <div className="flex flex-col items-center text-center space-y-4">
           <span className="text-xs uppercase tracking-widest text-rosegold font-bold">The Artist</span>
-          <h1 className="font-serif text-4xl md:text-6xl tracking-wide">About Sarah Vance</h1>
+          <h1 className="font-serif text-4xl md:text-6xl tracking-wide">About {BRAND_CONFIG.artistName}</h1>
           <p className="text-xs md:text-sm text-muted-grey font-sans max-w-lg leading-relaxed font-light">
             Blending structure, light, and clinical skin-preparation to craft bespoke editorial beauty.
           </p>
@@ -51,7 +52,7 @@ export default function AboutPage() {
           <div className="relative aspect-[3/4] overflow-hidden border border-charcoal/10 shadow-sm max-w-md mx-auto w-full">
             <Image
               src="/images/about_bio.png"
-              alt="Sarah Vance Artistry portrait"
+              alt={`${BRAND_CONFIG.artistName} Artistry portrait`}
               width={400}
               height={533}
               unoptimized
@@ -66,7 +67,7 @@ export default function AboutPage() {
               <span className="italic text-rosegold">Creative Refinement</span>
             </h2>
             <p className="text-xs md:text-sm text-muted-grey leading-relaxed font-sans font-light">
-              Sarah Vance is an internationally acclaimed makeup artist with over twelve years of professional skin-focus styling. Rooted in NYC and operating worldwide, Sarah&apos;s work has graced high-fashion runways, global magazine covers, and luxury destination weddings.
+              {BRAND_CONFIG.artistName} is an internationally acclaimed makeup artist with over twelve years of professional skin-focus styling. Rooted in Jamshedpur, Jharkhand and operating worldwide, Zara&apos;s work has graced high-fashion runways, global magazine covers, and luxury destination weddings.
             </p>
             <p className="text-xs md:text-sm text-muted-grey leading-relaxed font-sans font-light">
               She began her training at the London School of Beauty, transitioning rapidly into runway assisting for Paris Fashion Week. Her style is characterized by &ldquo;lit-from-within&rdquo; glass skin, precision graphic elements, and an obsession with skin health.
@@ -99,7 +100,7 @@ export default function AboutPage() {
           <h2 className="font-serif text-2xl md:text-3xl text-center">Professional Timeline</h2>
           <div className="relative border-l border-charcoal/10 ml-4 md:ml-32 space-y-8">
             {[
-              { year: '2023 - Present', title: 'Independent Studio, NYC Flatiron', details: 'Operating private luxury beauty registry for destination brides and VIP gala clients.' },
+              { year: '2023 - Present', title: 'Independent Studio, Jamshedpur', details: 'Operating private luxury beauty registry for destination brides and VIP gala clients.' },
               { year: '2019 - 2022', title: 'Runway Team Lead, London Fashion Week', details: 'Managed a team of 15 artists back-of-house executing consistent graphic and glass-skin looks.' },
               { year: '2015 - 2018', title: 'Senior Editorial Stylist, Vogue Partner', details: 'Assisted principal makeup directors on studio campaign sets and outdoor editorial layouts.' },
               { year: '2013 - 2014', title: 'Master Academy Honors Graduate', details: 'Completed intensive master credentials focusing on HD photographic lighting aesthetics.' }
@@ -156,7 +157,7 @@ export default function AboutPage() {
             href="/booking"
             className="bg-charcoal text-cream hover:bg-rosegold hover:text-charcoal px-10 py-4 text-xs tracking-widest uppercase font-semibold transition-all duration-300 rounded-none inline-block"
           >
-            Schedule Consultation With Sarah
+            Schedule Consultation With Zara
           </Link>
         </div>
 

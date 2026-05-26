@@ -6,6 +6,7 @@ import { useBooking } from '../context/BookingContext';
 import servicesData from '../data/services.json';
 import CalendarPlaceholder from './CalendarPlaceholder';
 import { User, Calendar, MapPin, Sparkles, CheckCircle2, ChevronRight, ChevronLeft, Loader2 } from 'lucide-react';
+import { BRAND_CONFIG } from '@/config/branding';
 
 export default function BookingForm() {
   const {
@@ -126,7 +127,7 @@ export default function BookingForm() {
         <CheckCircle2 className="w-16 h-16 text-rosegold" />
         <h2 className="font-serif text-3xl text-charcoal">Consultation Requested</h2>
         <p className="text-sm text-muted-grey font-sans max-w-md leading-relaxed">
-          Thank you for requesting a session, <span className="font-semibold text-charcoal">{booking.name}</span>. A detailed estimate and confirmation draft has been sent to <span className="font-semibold text-charcoal">{booking.email}</span>. Sarah will review your details for <span className="font-semibold text-charcoal">{booking.date}</span> and contact you shortly.
+          Thank you for requesting a session, <span className="font-semibold text-charcoal">{booking.name}</span>. A detailed estimate and confirmation draft has been sent to <span className="font-semibold text-charcoal">{booking.email}</span>. {BRAND_CONFIG.artistName.split(' ')[0]} will review your details for <span className="font-semibold text-charcoal">{booking.date}</span> and contact you shortly.
         </p>
         <button
           onClick={() => {
@@ -348,7 +349,7 @@ export default function BookingForm() {
                     value={booking.location}
                     onChange={(e) => updateBooking({ location: e.target.value })}
                     className="bg-transparent border-b border-charcoal/20 focus:border-rosegold focus:outline-none py-1.5 text-sm tracking-wide"
-                    placeholder="St. Regis Hotel, Penthouse B, NYC"
+                    placeholder="E.g., Near Asian Inn, Dhatkidhi, Jamshedpur"
                   />
                   {formErrors.location && (
                     <span className="text-[10px] text-red-500 font-semibold">{formErrors.location}</span>
